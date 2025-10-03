@@ -1,0 +1,13 @@
+{
+    "compliance_rate_clean": 1.0,
+    "compliance_rate_tempo": 1.0,
+    "confidence_interval_clean": [
+        NaN,
+        NaN
+    ],
+    "confidence_interval_tempo": [
+        NaN,
+        NaN
+    ],
+    "convergence_metrics": "not_implemented"
+}

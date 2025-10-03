@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DecodeResponse",
+  "type": "object",
+  "required": ["windows", "segments", "meta"],
+  "properties": {
+    "windows": {
+      "type": "array",
+      "items": { "type": "object", "required": ["start_ms", "end_ms"],
+        "properties": {
+          "start_ms": { "type": "integer", "minimum": 0 },
+          "end_ms":   { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "segments": { "$ref": "#/properties/windows" },
+    "meta": {
+      "type": "object",
+      "required": ["algo_version", "tau", "alpha", "win_s", "hop_s", "band_hz"],
+      "properties": {
+        "algo_version": { "type": "string" },
+        "tau":  { "type": "number" },
+        "alpha":{ "type": "number" },
+        "win_s":{ "type": "number" },
+        "hop_s":{ "type": "number" },
+        "band_hz": {
+          "type": "array",
+          "items": { "type": "number" },
+          "minItems": 2, "maxItems": 2
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

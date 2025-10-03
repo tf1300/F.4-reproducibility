@@ -1,0 +1,8 @@
+transform,recall
+clean,0.96
+mp3_128,0.94
+mp3_256,0.95
+eq_hs+6,0.96
+eq_hs-6,0.55
+tempo_1.03,0.94
+tempo_0.97,0.95

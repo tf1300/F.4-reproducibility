@@ -1,0 +1,32 @@
+{
+  "detection_parameters": {
+    "channels": {
+      "watermark": {
+        "p": 0.8875
+      }
+    },
+    "precision_target": 0.99
+  },
+  "enforcement_parameters": {
+    "mu_enforce": 0.913
+  },
+  "economic_parameters": {
+    "ic_pct_base": 0.012,
+    "_gas": {
+      "base_gas_units": 23000,
+      "per_source_gas_units": 4027
+    }
+  },
+  "penalty_structure": {
+    "penalty_rates": [0.03, 0.04, 0.05, 0.07],
+    "deterrence_multipliers": [1.5, 2.0, 2.5],
+    "evasion_cost_percentage": 0.5
+  },
+  "simulation_parameters": {
+    "monte_carlo_iterations": 1000,
+    "royalty_range_usd": [
+      100,
+      10000
+    ]
+  }
+}

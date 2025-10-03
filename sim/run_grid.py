@@ -1,0 +1,1 @@
+print("Modeling grid placeholder - implement economic model here")

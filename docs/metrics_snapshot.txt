@@ -1,0 +1,31 @@
+# HELP wm_tau Watermark threshold tau
+# TYPE wm_tau gauge
+wm_tau 0.015
+# HELP wm_alpha Watermark embed alpha
+# TYPE wm_alpha gauge
+wm_alpha 0.035
+# HELP wm_calibration_digest SHA256 of calibration.json (first 12 hex)
+# TYPE wm_calibration_digest gauge
+wm_calibration_digest{hex="6dad82e2361e"} 1.0
+# HELP wm_decode_seconds Decode handler latency (seconds) per request
+# TYPE wm_decode_seconds histogram
+wm_decode_seconds_bucket{le="0.01"} 2.0
+wm_decode_seconds_bucket{le="0.02"} 2.0
+wm_decode_seconds_bucket{le="0.05"} 2.0
+wm_decode_seconds_bucket{le="0.1"} 2.0
+wm_decode_seconds_bucket{le="0.2"} 150.0
+wm_decode_seconds_bucket{le="0.3"} 202.0
+wm_decode_seconds_bucket{le="0.5"} 202.0
+wm_decode_seconds_bucket{le="0.75"} 202.0
+wm_decode_seconds_bucket{le="1.0"} 202.0
+wm_decode_seconds_bucket{le="1.5"} 202.0
+wm_decode_seconds_bucket{le="2.0"} 202.0
+wm_decode_seconds_bucket{le="3.0"} 202.0
+wm_decode_seconds_bucket{le="5.0"} 202.0
+wm_decode_seconds_bucket{le="10.0"} 202.0
+wm_decode_seconds_bucket{le="+Inf"} 202.0
+wm_decode_seconds_count 202.0
+wm_decode_seconds_sum 39.020055909999655
+# HELP wm_decode_seconds_created Decode handler latency (seconds) per request
+# TYPE wm_decode_seconds_created gauge
+wm_decode_seconds_created 1.7566042064236138e+09

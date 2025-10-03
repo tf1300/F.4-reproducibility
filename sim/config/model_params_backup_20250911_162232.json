@@ -1,0 +1,26 @@
+{
+     "detection_parameters": {
+       "channels": {
+         "watermark": {"p": 0.28, "weight": 1.0},
+         "provenance": {"p": 0.12, "weight": 0.7}
+       }
+     },
+     "enforcement_parameters": {
+       "mu_oracle": 0.95,
+       "mu_ipfs": 0.98,
+       "mu_sc": 0.97,
+       "mu_registry": 0.98
+     },
+     "economic_parameters": {
+       "ic_pct_base": 0.010,
+       "watermarking_overhead_pct": 0.002,
+       "fixed_costs_usd": {"ipfs": 6000, "oracle": 3000, "setup": 20000},
+       "gas_base_cost": 21000,
+       "gas_per_source": 100,
+       "l2_cost_reduction_factor": 10
+     },
+     "penalty_structure": {
+        "penalty_rates": [0.03, 0.04, 0.05, 0.07],
+        "evasion_cost_percentage": 0.1
+    }
+}

@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+
+# Testing
+.pytest_cache/
+
+# Environment
+.env
+.env.thesis
+
+# Node.js
+node_modules/
+
+# Hardhat
+artifacts/
+cache/
+hardhat.cache/
+
+# Generated outputs
+outputs/
+generated_figures/
+generated_figures_v2/
+generated_figures_v3/
+generated_figures_v4/
+generated_figures_v5/
+generated_figures_v6/
+generated_figures_v7/
+gas_output.txt
+sensitivity_analysis.csv
+*.log
+sim/plots/
+
+# Project-specific
+n8n/
+ipfs_data/
+
+# Sensitive
+registry/source_wallets.json
+
+# OS-specific
+.DS_Store
+Thumbs.db

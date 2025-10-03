@@ -1,0 +1,13 @@
+{
+  "algo_version": "prf-win-v1",
+  "alpha": 0.035,
+  "band_hz": [
+    3000,
+    6000
+  ],
+  "created_at": "2025-08-29T00:00:00Z",
+  "hop_s": 0.5,
+  "sr": 44100,
+  "tau": 0.015,
+  "win_s": 2.0
+}
